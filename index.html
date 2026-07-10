@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRM Medical College Hospital &amp; Research Centre — Admissions 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+/* ============================================
+   ROOT VARIABLES (provided design system)
+   ============================================ */
+:root {
+    --color-primary: #137fc1;
+    --color-primary-dark: #0052a3;
+    --color-primary-light: #044d88;
+    --color-secondary: #53a766;
+    --color-secondary-light: #79da81;
+    --color-accent-pink: #ff69b4;
+    --color-accent-pink-light: #ffd9ecb2;
+    --color-accent-red: #f44336;
+    --color-accent-red-light: #ff5252;
+    --color-accent-yellow-top: #ecb202;
+    --color-accent-yellow: #ffc107;
+    --color-accent-yellow-light: #fff4d49d;
+    --color-gold: #cfbe25;
+    --color-black: #202020;
+    --color-text-primary: #333;
+    --color-text-secondary: #666;
+    --color-text-light: #999;
+    --color-white: #ffffff;
+    --color-background-light: #f8f9fa;
+    --color-navy: #1a237e;
+    --color-navy-light: #283593;
+    --color-navy-medium: #3949ab;
+    --color-green-light: #66bb6a;
+    --color-green-olive: #8bc34a;
+    --color-green-olive-light: #aed581;
+    --color-blue-light: #2196f3;
+    --color-blue-lighter: #42a5f5;
+    --color-purple: #9c27b0;
+    --color-purple-light1: #ca4ae0;
+    --color-purple-light: #ba68c8;
+    --color-teal: #009688;
+    --color-teal-light: #0096881a;
+    --color-teal-light1:#04aa99b2;
+    --color-brown: #795548;
+    --color-brown-light: #a1887f;
+    --color-cyan: #00aaff;
+    --color-whatsapp: #25D366;
+    --color-whatsapp-dark: #128C7E;
+    --color-twitter: #1DA1F2;
+    --color-twitter-dark: #0d8bd9;
+    --color-facebook: #1877f2;
+    --color-facebook-dark: #4267B2;
+    --color-youtube: #FF0000;
+    --color-youtube-dark: #cc0000;
+    --color-linkedin: #0077b5;
+    --color-linkedin-dark: #0e76a8;
+    --primary-color: #0066cc;
+    --primary-dark: #004999;
+    --accent-color: #4caf50;
+    --text-color: #333;
+    --text-light: #666;
+    --background-light: #f8f9fa;
+    --background-gradient-start: #E3F5FF;
+    --background-gradient-end: #E8F5E9;
+    --white: #ffffff;
+    --nav-shadow: rgba(0, 0, 0, 0.1);
+    --card-shadow: rgba(0, 0, 0, 0.08);
+    --gradient-green: linear-gradient(135deg, #49e951 , #264ed3);
+    --color-primary: #0066cc;
+    --color-primary-dark: #0052a3;
+    --color-primary-light: #E3F5FF;
+    --color-secondary: #4caf50;
+    --color-secondary-light:#4caf501a;
+    --color-accent: #ff6b6b;
+    --color-accent-light1:#f77e7e;
+    --color-accent-light:#fff4f4e0;
+    --color-purple: #9c27b0;
+    --color-purple-light: #9c27b01a;
+    --color-orange: #ff9800;
+    --color-orange-light:#ff98001a;
+    --color-teal: #009688;
+    --color-text-primary: #333;
+    --color-text-secondary: #666;
+    --color-white: #ffffff;
+    --color-background-light: #f8f9fa;
+
+    --color-ig-1: #f09433;
+    --color-ig-1-light: #ffdfbc4f;
+    --color-ig-2: #e6683c;
+    --color-ig-3: #dc2743;
+    --color-ig-4: #cc2366;
+    --color-ig-5: #bc1888;
+
+    --padding-section: 5rem;
+    --padding-card: 2rem;
+    --padding-large-card: 3rem;
+    --gap-small: 1rem;
+    --gap-medium: 2rem;
+    --gap-large: 3rem;
+
+    --spacing-xs: 0.3rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 2.5rem;
+    --spacing-3xl: 3rem;
+    --spacing-4xl: 4rem;
+    --spacing-5xl: 5rem;
+    --spacing-6xl: 6rem;
+    --spacing-8xl: 8rem;
+
+    --font-xs: 0.85rem;
+    --font-sm: 0.9rem;
+    --font-md: 0.95rem;
+    --font-base: 1rem;
+    --font-lg: 1.1rem;
+    --font-xl: 1.2rem;
+    --font-2xl: 1.3rem;
+    --font-3xl: 1.5rem;
+    --font-4xl: 2rem;
+    --font-5xl: 2.5rem;
+    --font-6xl: 2.8rem;
+    --font-7xl: 3rem;
+    --font-8xl: 3.5rem;
+    --font-small: 0.9rem;
+    --font-regular: 1rem;
+    --font-medium: 1.1rem;
+    --font-large: 1.3rem;
+    --font-xlarge: 2rem;
+    --font-xxlarge: 2.5rem;
+    --font-hero: 3rem;
+
+    --radius-sm: 10px;
+    --radius-md: 15px;
+    --radius-lg: 20px;
+    --radius-xl: 25px;
+    --radius-2xl: 50px;
+    --radius-full: 50%;
+
+    --radius-small: 10px;
+    --radius-medium: 15px;
+    --radius-round: 50%;
+    --border-thick: 5px;
+
+    --transition: 0.3s ease;
+    --transition-fast: 0.3s;
+    --transition-medium: 0.5s;
+    --transition-slow: 0.8s;
+
+    --shadow-sm: 0 2px 5px rgba(0,0,0,0.1);
+    --shadow-md: 0 3px 10px rgba(0,0,0,0.1);
+    --shadow-lg: 0 5px 20px rgba(0,0,0,0.08);
+    --shadow-xl: 0 10px 30px rgba(0,0,0,0.08);
+    --shadow-2xl: 0 15px 40px rgba(0,0,0,0.15);
+    --shadow-primary: 0 5px 25px rgba(0,102,204,0.4);
+    --shadow-primary-hover: 0 8px 30px rgba(0,102,204,0.6);
+    --shadow-button: 0 4px 15px rgba(0,102,204,0.3);
+    --shadow-button-hover: 0 6px 20px rgba(0,102,204,0.4);
+
+    --size-icon-sm: 30px;
+    --size-icon-md: 45px;
+    --size-icon-lg: 50px;
+    --size-icon-xl: 60px;
+    --size-icon-2xl: 90px;
+    --size-icon-3xl: 100px;
+    --size-logo: 50px;
+    --size-avatar: 100px;
+
+    --container-sm: 1200px;
+    --container-md: 1300px;
+    --container-lg: 1400px;
+    --container-xl: 2000px;
+
+    --z-base: 1;
+    --z-raised: 2;
+    --z-dropdown: 3;
+    --z-sticky: 1000;
+    --z-fixed: 999;
+
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.3;
+    --line-height-relaxed: 1.4;
+    --line-height-loose: 1.6;
+    --line-height-loose-xl: 1.7;
+    --line-height-loose-2xl: 1.8;
+
+    --letter-spacing-tight: 1px;
+    --letter-spacing-normal: 2px;
+
+    --opacity-light: 0.1;
+    --opacity-medium: 0.2;
+    --opacity-semi: 0.3;
+    --opacity-half: 0.5;
+    --opacity-70: 0.7;
+    --opacity-90: 0.9;
+
+    --gradient-1:linear-gradient(135deg, var(--color-primary-light) 50%, var(--color-secondary-light) 100%);
+    --gradient-2: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+    --gradient-3: linear-gradient(to left, #28d4ff,#008f2b);
+    --gradient-4: linear-gradient(135deg, var(--color-primary-light) 0%, #dff3ea 100%);
+    --gradient-hero: radial-gradient(120% 140% at 8% -10%, #0e3a8f 0%, transparent 55%), radial-gradient(90% 120% at 100% 0%, #0d5c52 0%, transparent 60%), linear-gradient(160deg, #0a1a4d 0%, #0f2a72 46%, #0a3d63 100%);
+
+    /* Medical-specific tokens, derived from the existing system */
+    --font-display: 'Source Serif 4', Georgia, serif;
+    --font-body: 'Manrope', -apple-system, sans-serif;
+    --color-cross: var(--color-accent-red);
+    --color-vital: var(--color-secondary-light);
+    --tracking-display: -0.02em;
+
+    /* Fluid type scale -- clamps between mobile and desktop instead of jumping at breakpoints */
+    --font-xs: clamp(0.78rem, 0.74rem + 0.2vw, 0.85rem);
+    --font-sm: clamp(0.85rem, 0.81rem + 0.2vw, 0.92rem);
+    --font-md: clamp(0.92rem, 0.87rem + 0.25vw, 1rem);
+    --font-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.02rem);
+    --font-lg: clamp(1.02rem, 0.96rem + 0.3vw, 1.15rem);
+    --font-xl: clamp(1.1rem, 1.02rem + 0.4vw, 1.3rem);
+    --font-2xl: clamp(1.22rem, 1.1rem + 0.6vw, 1.45rem);
+    --font-3xl: clamp(1.38rem, 1.2rem + 0.9vw, 1.7rem);
+    --font-4xl: clamp(1.65rem, 1.35rem + 1.5vw, 2.15rem);
+    --font-5xl: clamp(1.9rem, 1.45rem + 2.25vw, 2.75rem);
+    --font-6xl: clamp(2.1rem, 1.5rem + 3vw, 3.1rem);
+    --font-7xl: clamp(2.4rem, 1.6rem + 4vw, 3.4rem);
+    --font-8xl: clamp(2.7rem, 1.5rem + 6vw, 4.35rem);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-primary);
+    line-height: var(--line-height-loose);
+    background: var(--color-white);
+    overflow-x: hidden;
+}
+img, svg { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+.container { max-width: var(--container-sm); margin: 0 auto; padding: 0 var(--spacing-xl); }
+.eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: var(--font-xs); font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--color-primary-dark);
+}
+.eyebrow::before {
+    content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--color-cross);
+    display: inline-block; box-shadow: 0 0 0 3px rgba(244,67,54,0.16);
+    flex-shrink: 0;
+}
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; color: var(--color-navy); line-height: var(--line-height-tight); letter-spacing: var(--tracking-display); }
+.section-head { max-width: 640px; margin: 0 auto var(--spacing-4xl); text-align: center; }
+.section-head h2 { font-size: var(--font-6xl); margin-top: var(--spacing-md); }
+.section-head p { color: var(--color-text-secondary); margin-top: var(--spacing-md); font-size: var(--font-lg); line-height: var(--line-height-loose-xl); }
+.btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 0.9rem 1.9rem; border-radius: var(--radius-2xl);
+    font-weight: 700; font-size: var(--font-md); letter-spacing: -0.005em; transition: var(--transition);
+}
+.btn-primary { background: var(--color-primary); color: var(--color-white); box-shadow: var(--shadow-button); }
+.btn-primary:hover { background: var(--color-primary-dark); box-shadow: var(--shadow-button-hover); transform: translateY(-2px); }
+.btn-outline { border: 2px solid var(--color-primary); color: var(--color-primary); }
+.btn-outline:hover { background: var(--color-primary); color: var(--color-white); }
+
+/* ---------- Pulse divider (signature element) ---------- */
+.pulse-divider { width: 100%; height: 46px; overflow: hidden; }
+.pulse-divider svg { width: 100%; height: 100%; }
+.pulse-line-path {
+    fill: none; stroke: var(--color-secondary-light, #79da81);
+    stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+    stroke-dasharray: 1400; stroke-dashoffset: 1400;
+    animation: draw-pulse 3.4s ease-out forwards infinite;
+}
+@keyframes draw-pulse { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .pulse-line-path { animation: none; stroke-dashoffset: 0; } }
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: sticky; top: 0; z-index: var(--z-sticky);
+    background: var(--color-white); box-shadow: var(--nav-shadow) 0 2px 12px;
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 0.9rem var(--spacing-xl); max-width: var(--container-sm); margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 0.7rem; }
+.brand-mark {
+    width: 44px; height: 44px; border-radius: var(--radius-round);
+    background: var(--gradient-2); display: flex; align-items: center; justify-content: center;
+    color: var(--color-white); flex-shrink: 0;
+}
+.brand-text h1 { font-size: var(--font-lg); letter-spacing: -0.01em; }
+.brand-text span { display: block; font-size: 0.66rem; color: var(--color-text-secondary); font-family: var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; }
+.nav-links { display: flex; align-items: center; gap: var(--spacing-2xl); }
+.nav-links a { font-size: var(--font-sm); font-weight: 600; color: var(--color-text-primary); transition: var(--transition); }
+.nav-links a:hover { color: var(--color-primary); }
+.nav-cta { display: flex; align-items: center; gap: var(--spacing-md); }
+.nav-toggle { display: none; flex-direction: column; gap: 5px; }
+.nav-toggle span { width: 24px; height: 2px; background: var(--color-navy); }
+
+/* ---------- Hero ---------- */
+.hero {
+    position: relative; overflow: hidden;
+    padding: calc(var(--spacing-6xl) + 1.5rem) 0 var(--spacing-4xl);
+    background: var(--gradient-hero);
+    isolation: isolate;
+}
+.hero::before {
+    content: ''; position: absolute; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 42px 42px;
+    -webkit-mask-image: radial-gradient(80% 65% at 50% 20%, #000 0%, transparent 75%);
+            mask-image: radial-gradient(80% 65% at 50% 20%, #000 0%, transparent 75%);
+}
+.hero::after {
+    content: ''; position: absolute; inset: 0; z-index: 0;
+    background: radial-gradient(circle at 88% 8%, rgba(121,218,129,0.28), transparent 50%);
+}
+.hero-pulse-bg { position: absolute; left: 0; right: 0; bottom: 8%; height: 90px; z-index: 0; opacity: 0.35; pointer-events: none; }
+.hero-pulse-bg svg { width: 100%; height: 100%; }
+.hero-pulse-bg path { fill: none; stroke: var(--color-secondary-light); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw-pulse 4.5s ease-out 0.3s forwards infinite; }
+.hero-grid, .hero-copy, .apply-card { position: relative; z-index: 2; }
+.hero-copy h2, .hero-copy p, .hero-strip, .hero-copy .eyebrow { text-shadow: 0 2px 14px rgba(0,0,0,0.35); }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: var(--gap-large); align-items: center; }
+.hero-copy .eyebrow { color: var(--color-secondary-light); }
+.hero-copy .eyebrow::before { background: var(--color-secondary-light); box-shadow: 0 0 0 3px rgba(121,218,129,0.25); }
+.hero-trust { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--spacing-md) 0 0; }
+.hero-trust span {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.04em; color: rgba(255,255,255,0.92); background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.18); padding: 5px 12px 5px 9px; border-radius: var(--radius-2xl);
+    backdrop-filter: blur(6px);
+}
+.hero-trust span svg { flex-shrink: 0; color: var(--color-secondary-light); }
+.hero-copy h2 {
+    font-size: var(--font-8xl); color: var(--color-white); margin: var(--spacing-lg) 0 var(--spacing-lg);
+    line-height: 1.08; letter-spacing: -0.03em; max-width: 15ch;
+}
+.hero-copy h2 em { font-style: normal; color: var(--color-secondary-light); background: linear-gradient(180deg, transparent 72%, rgba(121,218,129,0.35) 72%); }
+.hero-copy p { color: rgba(255,255,255,0.88); font-size: var(--font-lg); max-width: 480px; margin-bottom: var(--spacing-xl); line-height: var(--line-height-loose-xl); }
+.hero-actions { display: flex; gap: var(--spacing-md); flex-wrap: wrap; margin-bottom: var(--spacing-3xl); }
+.btn-ghost-light { color: var(--color-white); border: 2px solid rgba(255,255,255,0.5); }
+.btn-ghost-light:hover { background: rgba(255,255,255,0.12); border-color: var(--color-white); }
+.hero-strip { display: flex; gap: var(--spacing-2xl); flex-wrap: wrap; }
+.hero-strip div { position: relative; padding-left: var(--spacing-md); border-left: 2px solid rgba(255,255,255,0.22); }
+.hero-strip div:first-child { padding-left: 0; border-left: none; }
+.hero-strip div strong { display: block; font-size: var(--font-3xl); color: var(--color-white); font-family: var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.hero-strip div span { font-size: 0.7rem; color: rgba(255,255,255,0.72); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+.hero-photo-strip { display: flex; gap: 14px; margin-top: var(--spacing-2xl); align-items: center; }
+.hps-tile { width: 76px; height: 76px; border-radius: var(--radius-md); background-size: cover; background-position: center; box-shadow: var(--shadow-lg); border: 2px solid rgba(255,255,255,0.3); transition: transform var(--transition); }
+.hps-tile:nth-child(1) { transform: rotate(-4deg); }
+.hps-tile:nth-child(2) { transform: translateY(-6px); }
+.hps-tile:nth-child(3) { transform: rotate(4deg); }
+.hero-photo-strip:hover .hps-tile { transform: none; }
+.hero-photo-note { font-size: 0.72rem; color: rgba(255,255,255,0.65); letter-spacing: 0.02em; max-width: 110px; line-height: 1.35; }
+
+/* Application card */
+.apply-card {
+    background: var(--color-white); border-radius: var(--radius-lg);
+    box-shadow: 0 25px 60px -12px rgba(6,15,45,0.55), 0 4px 16px rgba(6,15,45,0.12);
+    padding: var(--spacing-xl); position: relative; overflow: hidden;
+}
+.apply-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary-light) 55%, var(--color-accent-yellow));
+}
+.apply-card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--spacing-lg); padding-top: 2px; }
+.apply-card-head h3 { font-size: var(--font-xl); color: var(--color-navy); letter-spacing: -0.01em; }
+.apply-badge { background: var(--color-accent-yellow-light); color: var(--color-accent-yellow-top); font-size: 0.7rem; font-weight: 700; padding: 4px 10px; border-radius: var(--radius-2xl); text-transform: uppercase; letter-spacing: var(--letter-spacing-tight); }
+.field { margin-bottom: var(--spacing-md); }
+.field label { display: block; font-size: var(--font-xs); font-weight: 700; color: var(--color-text-secondary); margin-bottom: 4px; }
+.field input, .field select {
+    width: 100%; padding: 0.7rem 0.9rem; border: 1.5px solid #e3e7ed; border-radius: var(--radius-sm);
+    font-size: var(--font-sm); font-family: inherit; color: var(--color-text-primary); background: var(--color-background-light);
+    transition: var(--transition);
+}
+.field label { letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.7rem; }
+.field input:focus, .field select:focus { outline: none; border-color: var(--color-primary); background: var(--color-white); box-shadow: 0 0 0 4px rgba(19,127,193,0.14); }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-md); }
+.apply-submit { width: 100%; justify-content: center; margin-top: var(--spacing-sm); font-size: var(--font-base); }
+.apply-note { text-align: center; font-size: var(--font-xs); color: var(--color-text-secondary); margin-top: var(--spacing-md); }
+.apply-note a { color: var(--color-primary); font-weight: 700; }
+
+/* ---------- Accreditation strip ---------- */
+.accred { padding: var(--spacing-4xl) 0; background: var(--color-background-light); }
+.accred-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap-medium); margin-top: var(--spacing-2xl); }
+.accred-card {
+    background: var(--color-white); border-radius: var(--radius-md); padding: var(--spacing-lg);
+    display: flex; align-items: center; gap: var(--spacing-md); box-shadow: var(--shadow-md);
+    border-left: 4px solid var(--color-secondary-light);
+}
+.accred-icon {
+    width: var(--size-icon-lg); height: var(--size-icon-lg); border-radius: var(--radius-round);
+    background: var(--color-primary-light); display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; color: var(--color-primary-dark);
+}
+.accred-card h4 { font-size: var(--font-base); color: var(--color-navy); font-family: var(--font-body); font-weight: 800; }
+.accred-card p { font-size: var(--font-xs); color: var(--color-text-secondary); margin-top: 3px; }
+
+/* ---------- Campus film ---------- */
+.film { padding: var(--padding-section) 0; text-align: center; }
+.film-frame {
+    max-width: 900px; margin: var(--spacing-2xl) auto 0; position: relative; border-radius: var(--radius-lg);
+    overflow: hidden; box-shadow: var(--shadow-2xl); aspect-ratio: 16/8;
+    background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-primary) 60%, var(--color-secondary) 130%);
+}
+.film-frame::after {
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(115deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 26px);
+}
+.play-btn {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    width: 84px; height: 84px; border-radius: var(--radius-round); background: rgba(255,255,255,0.16);
+    border: 2px solid rgba(255,255,255,0.6); display: flex; align-items: center; justify-content: center;
+    color: var(--color-white); transition: var(--transition);
+}
+.play-btn:hover { background: var(--color-accent-red); border-color: var(--color-accent-red); transform: translate(-50%,-50%) scale(1.06); }
+.film-caption { position: absolute; left: var(--spacing-xl); bottom: var(--spacing-xl); color: var(--color-white); text-align: left; text-shadow: 0 2px 8px rgba(0,0,0,0.5); }
+.film-caption span { font-size: var(--font-xs); text-transform: uppercase; letter-spacing: var(--letter-spacing-normal); color: var(--color-secondary-light); }
+.film-caption h4 { color: var(--color-white); font-size: var(--font-xl); margin-top: 4px; }
+
+/* ---------- Stat bar ---------- */
+.stat-bar { background: var(--gradient-2); padding: var(--spacing-3xl) 0; }
+.stat-bar .container { display: grid; grid-template-columns: repeat(4,1fr); text-align: center; }
+.stat-bar .stat + .stat { border-left: 1px solid rgba(255,255,255,0.18); }
+.stat strong { display: block; font-family: var(--font-display); font-size: var(--font-7xl); color: var(--color-white); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.stat span { font-size: var(--font-xs); text-transform: uppercase; letter-spacing: var(--letter-spacing-tight); color: rgba(255,255,255,0.72); }
+
+/* ---------- Courses ---------- */
+.courses { padding: var(--padding-section) 0; }
+.course-list { display: grid; gap: var(--spacing-md); max-width: 820px; margin: 0 auto; }
+.course-item { border: 1px solid #e9edf2; border-radius: var(--radius-md); overflow: hidden; transition: var(--transition); }
+.course-item.active { border-color: var(--color-primary); box-shadow: var(--shadow-md); }
+.course-trigger {
+    width: 100%; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--spacing-lg) var(--spacing-xl); background: var(--color-white); text-align: left;
+}
+.course-trigger .ct-left { display: flex; align-items: center; gap: var(--spacing-md); }
+.course-num { font-family: var(--font-display); font-size: var(--font-sm); color: var(--color-secondary); font-weight: 700; }
+.course-trigger h3 { font-size: var(--font-lg); color: var(--color-navy); font-family: var(--font-body); font-weight: 800; }
+.course-trigger .chev { transition: transform var(--transition); color: var(--color-primary); }
+.course-item.active .chev { transform: rotate(180deg); }
+.course-panel { max-height: 0; overflow: hidden; transition: max-height var(--transition-medium) ease; background: var(--color-background-light); }
+.course-panel-inner { padding: 0 var(--spacing-xl) var(--spacing-lg); display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: var(--spacing-md); }
+.course-panel-inner p { color: var(--color-text-secondary); font-size: var(--font-sm); max-width: 480px; }
+.course-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.tag { font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: var(--radius-2xl); background: var(--color-teal-light); color: var(--color-teal); }
+.course-foot-note { text-align: center; font-size: var(--font-xs); color: var(--color-text-light); margin-top: var(--spacing-xl); }
+
+/* ---------- Documents ready ---------- */
+.docs { background: var(--color-navy); border-radius: var(--radius-lg); padding: var(--spacing-2xl); margin: 0 auto var(--padding-section); max-width: var(--container-sm); display: grid; grid-template-columns: auto repeat(3,1fr); align-items: center; gap: var(--spacing-xl); }
+.docs-title h4 { color: var(--color-white); font-size: var(--font-lg); }
+.docs-title span { font-size: var(--font-xs); color: rgba(255,255,255,0.6); }
+.doc-req { display: flex; align-items: center; gap: var(--spacing-md); color: var(--color-white); }
+.doc-icon { width: var(--size-icon-md); height: var(--size-icon-md); border-radius: var(--radius-round); background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.doc-req h5 { font-size: var(--font-sm); font-family: var(--font-body); }
+.doc-req p { font-size: 0.72rem; color: rgba(255,255,255,0.55); }
+
+/* ---------- Why choose ---------- */
+.why { background: var(--color-primary-light); padding: var(--padding-section) 0; }
+.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-lg); }
+.why-card { background: var(--color-white); border-radius: var(--radius-md); padding: var(--spacing-xl) var(--spacing-lg); box-shadow: var(--shadow-md); transition: var(--transition); text-align: left; }
+.why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+.why-icon { width: var(--size-icon-xl); height: var(--size-icon-xl); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--spacing-md); color: var(--color-white); }
+.why-card h4 { font-size: var(--font-md); font-family: var(--font-body); color: var(--color-navy); font-weight: 800; margin-bottom: 4px; }
+.why-card p { font-size: var(--font-xs); color: var(--color-text-secondary); }
+
+/* ---------- Global exposure ---------- */
+.global { padding: var(--spacing-4xl) 0; text-align: center; }
+.global-chips { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
+.global-chips span { font-size: var(--font-sm); font-weight: 700; color: var(--color-primary-dark); background: var(--color-primary-light); padding: 0.6rem 1.3rem; border-radius: var(--radius-2xl); }
+
+/* ---------- Residency showcase ---------- */
+.residency { background: var(--gradient-2); padding: var(--padding-section) 0; color: var(--color-white); }
+.residency .section-head h2, .residency .section-head p { color: var(--color-white); }
+.residency .section-head p { color: rgba(255,255,255,0.78); }
+.residency-highlights { display: grid; grid-template-columns: repeat(3,1fr); gap: var(--spacing-lg); margin-bottom: var(--spacing-3xl); }
+.rh-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius-md); padding: var(--spacing-xl); }
+.rh-card h4 { color: var(--color-white); font-size: var(--font-lg); margin-bottom: 6px; }
+.rh-card p { font-size: var(--font-sm); color: rgba(255,255,255,0.7); }
+.grad-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: var(--spacing-lg); }
+.grad-card { background: var(--color-white); border-radius: var(--radius-md); padding: var(--spacing-lg); color: var(--color-text-primary); text-align: center; }
+.grad-avatar { width: 74px; height: 74px; border-radius: var(--radius-round); margin: 0 auto var(--spacing-sm); background: var(--gradient-4); display: flex; align-items: center; justify-content: center; color: var(--color-primary-dark); font-family: var(--font-display); font-weight: 700; font-size: var(--font-xl); }
+.grad-card h5 { font-size: var(--font-sm); color: var(--color-navy); }
+.grad-card span.batch { font-size: 0.7rem; color: var(--color-text-light); display: block; margin-bottom: 6px; }
+.grad-outcome { font-size: var(--font-xs); font-weight: 700; color: var(--color-secondary); }
+
+/* ---------- Recruiters / affiliated hospitals ---------- */
+.recruiters { padding: var(--padding-section) 0; text-align: center; }
+.recruiter-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: var(--spacing-md); margin-top: var(--spacing-2xl); }
+.recruiter-chip { border: 1px solid #ececec; border-radius: var(--radius-sm); padding: var(--spacing-md) var(--spacing-sm); font-weight: 700; font-size: var(--font-xs); color: var(--color-text-secondary); transition: var(--transition); }
+.recruiter-chip:hover { border-color: var(--color-primary); color: var(--color-primary); transform: translateY(-3px); }
+
+/* ---------- Facts grid ---------- */
+.facts { padding: var(--padding-section) 0; background: var(--color-background-light); }
+.facts-inner { display: flex; gap: var(--gap-large); align-items: center; }
+.facts-copy { flex: 1; }
+.facts-copy .eyebrow { margin-bottom: var(--spacing-sm); }
+.facts-copy h2 { font-size: var(--font-6xl); margin-bottom: var(--spacing-md); }
+.facts-copy p { color: var(--color-text-secondary); max-width: 420px; }
+.facts-grid { flex: 1.3; display: grid; grid-template-columns: repeat(3,1fr); gap: var(--spacing-md); }
+.fact-cell { background: var(--color-white); border-radius: var(--radius-md); padding: var(--spacing-lg); text-align: center; box-shadow: var(--shadow-sm); }
+.fact-cell strong { display: block; font-family: var(--font-display); font-size: var(--font-3xl); color: var(--color-primary-dark); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.fact-cell span { font-size: 0.72rem; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: var(--letter-spacing-tight); }
+
+/* ---------- Facilities in focus (image cards) ---------- */
+.facilities { padding: var(--padding-section) 0; background: var(--color-background-light); }
+.facility-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-lg); }
+.facility-card {
+    position: relative; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 3/4;
+    box-shadow: var(--shadow-lg);
+}
+.facility-card .fc-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform var(--transition-medium); }
+.facility-card:hover .fc-bg { transform: scale(1.08); }
+.facility-card .fc-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(0deg, rgba(6,10,32,0.96) 0%, rgba(6,10,32,0.55) 45%, rgba(6,10,32,0.05) 78%);
+    display: flex; flex-direction: column; justify-content: flex-end; padding: var(--spacing-lg);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+.facility-card .fc-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: var(--letter-spacing-normal); text-transform: uppercase; color: var(--color-secondary-light); margin-bottom: 6px; }
+.facility-card h4 { color: var(--color-white); font-size: var(--font-lg); font-family: var(--font-body); font-weight: 800; }
+.facility-card p { color: rgba(255,255,255,0.78); font-size: var(--font-xs); max-height: 0; opacity: 0; overflow: hidden; transition: var(--transition); }
+.facility-card:hover p { max-height: 80px; opacity: 1; margin-top: 8px; }
+
+/* ---------- Faculty spotlight (portrait photos) ---------- */
+.faculty { padding: var(--padding-section) 0; text-align: center; }
+.faculty-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-lg); margin-top: var(--spacing-2xl); }
+.faculty-card { text-align: left; }
+.faculty-photo { aspect-ratio: 1/1; border-radius: var(--radius-md); background-size: cover; background-position: center; margin-bottom: var(--spacing-md); box-shadow: var(--shadow-md); position: relative; overflow: hidden; }
+.faculty-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.35), transparent 45%); }
+.faculty-card h5 { font-size: var(--font-sm); color: var(--color-navy); font-family: var(--font-body); font-weight: 800; }
+.faculty-card span { display: block; font-size: var(--font-xs); color: var(--color-primary); font-weight: 700; margin-top: 2px; }
+.faculty-card p { font-size: var(--font-xs); color: var(--color-text-secondary); margin-top: 4px; }
+
+/* ---------- Campus gallery (photo masonry) ---------- */
+.gallery { padding: var(--padding-section) 0; text-align: center; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 140px; gap: var(--spacing-md); margin-top: var(--spacing-2xl); }
+.gallery-tile {
+    border-radius: var(--radius-md); position: relative; overflow: hidden; display: flex; align-items: flex-end;
+    padding: var(--spacing-md); color: var(--color-white); font-weight: 700; font-size: var(--font-sm);
+    background-size: cover; background-position: center;
+}
+.gallery-tile { text-shadow: 0 2px 8px rgba(0,0,0,0.55); }
+.gallery-tile span { position: relative; z-index: 1; }
+.gallery-tile::before { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.15) 65%); }
+.g-big { grid-column: span 2; grid-row: span 2; }
+
+/* ---------- Footer ---------- */
+footer { background: var(--color-black); color: rgba(255,255,255,0.72); padding: var(--spacing-4xl) 0 var(--spacing-xl); }
+.foot-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1.2fr; gap: var(--gap-large); }
+.foot-brand .brand-text h1, .foot-brand .brand-text span { color: var(--color-white); }
+.foot-brand p { font-size: var(--font-xs); margin-top: var(--spacing-md); max-width: 260px; }
+footer h5 { color: var(--color-white); font-size: var(--font-sm); margin-bottom: var(--spacing-md); font-family: var(--font-body); }
+footer ul { list-style: none; }
+footer li { font-size: var(--font-xs); margin-bottom: 10px; }
+footer li a:hover { color: var(--color-secondary-light); }
+.foot-bottom { text-align: center; font-size: 0.72rem; margin-top: var(--spacing-3xl); padding-top: var(--spacing-lg); border-top: 1px solid rgba(255,255,255,0.1); }
+
+/* ---------- Reveal-on-scroll ---------- */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-copy h2 { max-width: none; }
+    .accred-grid, .why-grid, .residency-highlights, .grad-grid, .stat-bar .container { grid-template-columns: repeat(2,1fr); }
+    .recruiter-grid { grid-template-columns: repeat(3,1fr); }
+    .docs { grid-template-columns: repeat(2,1fr); }
+    .facts-inner { flex-direction: column; }
+    .facts-grid { width: 100%; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    .facility-grid, .faculty-grid { grid-template-columns: repeat(2,1fr); }
+    .gallery-grid { grid-template-columns: repeat(3,1fr); grid-auto-rows: 120px; }
+}
+@media (max-width: 640px) {
+    :root { --padding-section: 3rem; }
+    .nav-links { display: none; }
+    .nav-toggle { display: flex; }
+    .hero-strip { gap: var(--spacing-lg) var(--spacing-xl); }
+    .hero-strip div { flex: 0 0 calc(50% - var(--spacing-md)); border-left: none; padding-left: 0; }
+    .hero-photo-strip { flex-wrap: wrap; }
+    .accred-grid, .why-grid, .residency-highlights, .grad-grid, .gallery-grid, .stat-bar .container, .recruiter-grid, .docs { grid-template-columns: 1fr 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .field-row { grid-template-columns: 1fr; }
+    .facility-grid, .faculty-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 110px; }
+    .g-big { grid-column: span 2; grid-row: span 1; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8.1 2.4 4.5 6 4.1c2-.2 3.7.9 4.8 2.4h2.4C14.3 5 16 3.9 18 4.1c3.6.4 5.5 4 4 7.6C19.5 16.4 12 21 12 21z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 12h3l1.5-3L11 15l1.8-4.5L14 12h6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>SRM Medical College</h1>
+        <span>Hospital &amp; Research Centre</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#courses">Courses</a>
+      <a href="#hospital">Hospital</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#apply" class="btn btn-primary">Apply Now</a>
+      <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-pulse-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+      <path d="M0,45 L220,45 L255,45 L280,12 L310,78 L335,26 L360,45 L460,45 L495,45 L525,10 L550,80 L578,24 L605,45 L900,45 L935,45 L965,10 L992,80 L1018,24 L1045,45 L1200,45" />
+    </svg>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">MBBS &amp; Allied Health Admissions 2026</span>
+      <h2>Your calling to heal, <em>backed by a 1,200-bed teaching hospital.</em></h2>
+      <p>Train on real patients from day one inside a NABH-accredited multi-super-specialty hospital, guided by clinicians who still practise.</p>
+      <div class="hero-trust">
+        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>NMC Approved</span>
+        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>NAAC A++</span>
+        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>NABH Hospital</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#apply" class="btn btn-primary">Start Your Application</a>
+        <a href="#courses" class="btn btn-ghost-light">Explore Courses</a>
+      </div>
+      <div class="hero-strip">
+        <div><strong>1200+</strong><span>Hospital Beds</span></div>
+        <div><strong>500</strong><span>MBBS Seats</span></div>
+        <div><strong>28</strong><span>Super-specialties</span></div>
+        <div><strong>NMC</strong><span>Approved</span></div>
+      </div>
+      <div class="hero-photo-strip">
+        <div class="hps-tile" style="background-image:url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <div class="hps-tile" style="background-image:url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <div class="hps-tile" style="background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <span class="hero-photo-note">Life on the wards, 2026 batch</span>
+      </div>
+    </div>
+
+    <div class="apply-card" id="apply">
+      <div class="apply-card-head">
+        <h3>Admissions Open — 2026</h3>
+        <span class="apply-badge">NEET Based</span>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Application received — our admissions team will call you shortly.');">
+        <div class="field"><label>Full Name</label><input type="text" placeholder="Enter your full name" required></div>
+        <div class="field-row">
+          <div class="field"><label>Email</label><input type="email" placeholder="you@email.com" required></div>
+          <div class="field"><label>Mobile</label><input type="tel" placeholder="+91" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label>NEET Score</label><input type="number" placeholder="e.g. 590"></div>
+          <div class="field"><label>State</label><select><option>Select State</option><option>Tamil Nadu</option><option>Kerala</option><option>Karnataka</option><option>Andhra Pradesh</option><option>Other</option></select></div>
+        </div>
+        <div class="field"><label>Course Interested In</label>
+          <select><option>MBBS</option><option>BDS</option><option>B.Sc Nursing</option><option>Allied Health Sciences</option><option>Pharm.D</option></select>
+        </div>
+        <button type="submit" class="btn btn-primary apply-submit">Submit Application →</button>
+      </form>
+      <p class="apply-note">Already applied? <a href="#">Track your status</a></p>
+    </div>
+  </div>
+</header>
+
+<div class="pulse-divider">
+  <svg viewBox="0 0 1200 46" preserveAspectRatio="none">
+    <path class="pulse-line-path" d="M0,23 L260,23 L300,23 L320,4 L345,42 L365,14 L380,23 L440,23 L470,23 L495,6 L515,38 L535,16 L555,23 L900,23 L930,23 L955,4 L975,42 L995,14 L1015,23 L1200,23" />
+  </svg>
+</div>
+
+<!-- ============ ACCREDITATIONS ============ -->
+<section class="accred">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Trust &amp; Recognition</span>
+      <h2 style="font-size:var(--font-4xl)">Rankings &amp; Accreditations</h2>
+    </div>
+    <div class="accred-grid">
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v5c0 5-3.4 8.4-7 9-3.6-.6-7-4-7-9V7l7-4z"/></svg></div>
+        <div><h4>NMC Approved</h4><p>Recognised by the National Medical Commission for MBBS admissions.</p></div>
+      </div>
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M6 21v-2a6 6 0 0112 0v2"/></svg></div>
+        <div><h4>NAAC A++ Grade</h4><p>Highest institutional grade for academic and clinical excellence.</p></div>
+      </div>
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-8 4 16 2-8h6"/></svg></div>
+        <div><h4>NABH Accredited Hospital</h4><p>Teaching hospital certified for patient safety and care quality.</p></div>
+      </div>
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/></svg></div>
+        <div><h4>NIRF Ranked Medical College</h4><p>Ranked among India's top medical &amp; dental institutions in 2026.</p></div>
+      </div>
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <div><h4>WHO Global Directory Listed</h4><p>Eligible for international licensing exams (USMLE, PLAB &amp; more).</p></div>
+      </div>
+      <div class="accred-card reveal">
+        <div class="accred-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 6.9H21l-5.6 4.2 2.1 7L12 16l-5.5 4.1 2.1-7L3 8.9h6.6z"/></svg></div>
+        <div><h4>QS Ranked University</h4><p>Parent university ranked among top 50 Indian institutions.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAMPUS FILM ============ -->
+<section class="film">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Inside the Campus</span>
+      <h2 style="font-size:var(--font-5xl)">Walk through the teaching hospital</h2>
+    </div>
+    <div class="film-frame reveal">
+      <div class="play-btn" onclick="alert('Video would play here.')">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+      <div class="film-caption">
+        <span>2026 Admissions Open</span>
+        <h4>SRM Medical College Hospital, Tiruchirappalli</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STAT BAR ============ -->
+<section class="stat-bar">
+  <div class="container">
+    <div class="stat"><strong class="counter" data-target="1200">0</strong><span>Hospital Beds</span></div>
+    <div class="stat"><strong class="counter" data-target="52">0</strong><span>Clinical Departments</span></div>
+    <div class="stat"><strong class="counter" data-target="9">0</strong><span>Lakh+ Patients Treated / Yr</span></div>
+    <div class="stat"><strong class="counter" data-target="96">0</strong><span>% NEET-PG Qualifying Rate</span></div>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="courses" id="courses">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Programmes</span>
+      <h2 style="font-size:var(--font-5xl)">Courses We Offer</h2>
+    </div>
+    <div class="course-list" id="courseList">
+
+      <div class="course-item active reveal">
+        <button class="course-trigger">
+          <div class="ct-left"><span class="course-num">01</span><h3>MBBS</h3></div>
+          <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="course-panel">
+          <div class="course-panel-inner">
+            <p>5.5-year programme including a compulsory rotating internship, taught inside a working 1,200-bed hospital.</p>
+            <div class="course-tags"><span class="tag">NEET Required</span><span class="tag">500 Seats</span><span class="tag">NMC Approved</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-item reveal">
+        <button class="course-trigger">
+          <div class="ct-left"><span class="course-num">02</span><h3>BDS — Dental Surgery</h3></div>
+          <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="course-panel">
+          <div class="course-panel-inner">
+            <p>4-year programme plus internship, with on-campus dental hospital for hands-on clinical exposure.</p>
+            <div class="course-tags"><span class="tag">NEET Required</span><span class="tag">100 Seats</span><span class="tag">DCI Recognised</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-item reveal">
+        <button class="course-trigger">
+          <div class="ct-left"><span class="course-num">03</span><h3>B.Sc Nursing</h3></div>
+          <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="course-panel">
+          <div class="course-panel-inner">
+            <p>4-year degree with clinical postings across ICU, OT, paediatrics and community health rotations.</p>
+            <div class="course-tags"><span class="tag">INC Approved</span><span class="tag">150 Seats</span><span class="tag">Hostel Included</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-item reveal">
+        <button class="course-trigger">
+          <div class="ct-left"><span class="course-num">04</span><h3>Allied Health Sciences</h3></div>
+          <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="course-panel">
+          <div class="course-panel-inner">
+            <p>B.Sc programmes in Medical Lab Technology, Physiotherapy, Radiology &amp; OT Technology.</p>
+            <div class="course-tags"><span class="tag">4 Specialisations</span><span class="tag">Paid Internship</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-item reveal">
+        <button class="course-trigger">
+          <div class="ct-left"><span class="course-num">05</span><h3>MD / MS &amp; Diplomate (DNB)</h3></div>
+          <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="course-panel">
+          <div class="course-panel-inner">
+            <p>Postgraduate residencies across 28 super-specialties with high-volume case exposure.</p>
+            <div class="course-tags"><span class="tag">NEET-PG Required</span><span class="tag">28 Specialties</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="course-foot-note">Seat matrix subject to change as per NMC / state counselling guidelines for 2026–27.</p>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTS READY ============ -->
+<div class="container">
+  <div class="docs reveal">
+    <div class="docs-title"><h4>Made Simple</h4><span>Keep documents ready</span></div>
+    <div class="doc-req">
+      <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="11" r="3"/></svg></div>
+      <div><h5>Photograph</h5><p>200 x 230 px, 5 MB</p></div>
+    </div>
+    <div class="doc-req">
+      <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M3 17l4 4L21 7"/></svg></div>
+      <div><h5>Signature</h5><p>140 x 60 px, 5 MB</p></div>
+    </div>
+    <div class="doc-req">
+      <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></div>
+      <div><h5>Net Banking / Credit</h5><p>Debit Card | UPI | Wallet</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="why" id="hospital">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">The SRM Advantage</span>
+      <h2 style="font-size:var(--font-5xl)">Why SRM Medical College</h2>
+      <p>Learning medicine where academics and live patient care share the same address.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-primary)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M9 12h6M9 16h4"/></svg></div>
+        <h4>Attached 1,200-Bed Hospital</h4><p>Clinical rotations begin from year one, not internship.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-secondary)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><path d="M2 21v-1a6 6 0 016-6h2a6 6 0 016 6v1"/><path d="M17 3.6a3 3 0 010 5.8M22 21v-1a5.9 5.9 0 00-4-5.6"/></svg></div>
+        <h4>1:9 Faculty-Student Ratio</h4><p>Small clinical groups for genuine hands-on mentorship.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-accent-red)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M12 2v20M2 12h20" stroke-linecap="round"/></svg></div>
+        <h4>28 Super-Specialty Units</h4><p>Cardiology to neurosurgery, exposure across every discipline.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-navy-medium)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></div>
+        <h4>Global Elective Rotations</h4><p>Semester electives with partner teaching hospitals abroad.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-teal)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M3 21l6-6M3 21v-5h5M21 3l-6 6M21 3v5h-5"/></svg></div>
+        <h4>Simulation &amp; Skills Lab</h4><p>Rehearse procedures on high-fidelity manikins before the wards.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-purple)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h4>On-Campus Residences</h4><p>Secure hostels with mess, gym and 24/7 medical cover.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-brown)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg></div>
+        <h4>NEET-PG Coaching</h4><p>Faculty-led PG entrance prep woven into the final year.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon" style="background:var(--color-orange)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h4>Research From Year 2</h4><p>Student-authored papers, ICMR-funded student projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACILITIES IN FOCUS (IMAGE CARDS) ============ -->
+<section class="facilities">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">See It Yourself</span>
+      <h2 style="font-size:var(--font-5xl)">Facilities in focus</h2>
+      <p>A quick look at the spaces students train in every day.</p>
+    </div>
+    <div class="facility-grid">
+      <div class="facility-card reveal">
+        <div class="fc-bg" style="background-image:url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=900&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-primary), var(--color-navy));"></div>
+        <div class="fc-overlay">
+          <span class="fc-tag">Operating Theatre</span>
+          <h4>Central Surgical Suites</h4>
+          <p>Live-observation galleries let students shadow real procedures from year two.</p>
+        </div>
+      </div>
+      <div class="facility-card reveal">
+        <div class="fc-bg" style="background-image:url('https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=900&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-secondary), var(--color-teal));"></div>
+        <div class="fc-overlay">
+          <span class="fc-tag">Skills Lab</span>
+          <h4>Clinical Simulation Centre</h4>
+          <p>High-fidelity manikins for rehearsing procedures before the wards.</p>
+        </div>
+      </div>
+      <div class="facility-card reveal">
+        <div class="fc-bg" style="background-image:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-accent-red-light), var(--color-purple));"></div>
+        <div class="fc-overlay">
+          <span class="fc-tag">Learning Resources</span>
+          <h4>Medical Sciences Library</h4>
+          <p>24-hour reading halls with full access to global journals and databases.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACULTY SPOTLIGHT (PORTRAIT PHOTOS) ============ -->
+<section class="faculty">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Who You'll Learn From</span>
+      <h2 style="font-size:var(--font-5xl)">Clinicians who still practise</h2>
+      <p>Faculty who split their week between the lecture hall and the ward.</p>
+    </div>
+    <div class="faculty-grid">
+      <div class="faculty-card reveal">
+        <div class="faculty-photo" style="background-image:url('https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <h5>Dr. Vikram Iyer</h5><span>Head, Cardiology</span>
+        <p>MD, DM Cardiology — 22 years in interventional cardiology.</p>
+      </div>
+      <div class="faculty-card reveal">
+        <div class="faculty-photo" style="background-image:url('https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <h5>Dr. Anjali Reddy</h5><span>Head, Obstetrics &amp; Gynaecology</span>
+        <p>MS OBG — leads the college's maternal health outreach programme.</p>
+      </div>
+      <div class="faculty-card reveal">
+        <div class="faculty-photo" style="background-image:url('https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=500&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <h5>Dr. Suresh Menon</h5><span>Head, General Surgery</span>
+        <p>MS, FMAS — pioneers minimally invasive surgical training on campus.</p>
+      </div>
+      <div class="faculty-card reveal">
+        <div class="faculty-photo" style="background-image:url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=70&auto=format&fit=crop'), var(--gradient-4);"></div>
+        <h5>Dr. Priya Nathan</h5><span>Head, Paediatrics</span>
+        <p>MD Paediatrics — oversees the neonatal ICU teaching rotations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GLOBAL EXPOSURE ============ -->
+<section class="global">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom: var(--spacing-lg)">
+      <span class="eyebrow">Beyond Campus</span>
+      <h2 style="font-size:var(--font-4xl)">Clinical electives with partners in 20+ countries</h2>
+    </div>
+    <div class="global-chips reveal">
+      <span>Johns Hopkins Medicine</span><span>National University of Singapore</span><span>Imperial College London</span><span>University of Melbourne</span><span>University of Toronto</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESIDENCY SHOWCASE ============ -->
+<section class="residency">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Outcomes</span>
+      <h2 style="font-size:var(--font-5xl)">Where our graduates practise</h2>
+    </div>
+    <div class="residency-highlights">
+      <div class="rh-card reveal"><h4>96% NEET-PG Qualification</h4><p>Consistently above the national qualifying average.</p></div>
+      <div class="rh-card reveal"><h4>Residencies Nationwide</h4><p>Graduates placed in leading government &amp; private hospitals.</p></div>
+      <div class="rh-card reveal"><h4>International Licensure</h4><p>Alumni cleared USMLE, PLAB and MCCQE pathways.</p></div>
+    </div>
+    <div class="grad-grid">
+      <div class="grad-card reveal">
+        <div class="grad-avatar">AS</div>
+        <h5>Dr. Aarav Sharma</h5><span class="batch">MBBS 2025 Batch</span>
+        <div class="grad-outcome">Residency · AIIMS Delhi</div>
+      </div>
+      <div class="grad-card reveal">
+        <div class="grad-avatar">MN</div>
+        <h5>Dr. Meera Nair</h5><span class="batch">MBBS 2025 Batch</span>
+        <div class="grad-outcome">Residency · CMC Vellore</div>
+      </div>
+      <div class="grad-card reveal">
+        <div class="grad-avatar">RK</div>
+        <h5>Dr. Rohan Kumar</h5><span class="batch">MBBS 2025 Batch</span>
+        <div class="grad-outcome">Residency · Apollo Hospitals</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AFFILIATED / RECRUITING HOSPITALS ============ -->
+<section class="recruiters">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Network</span>
+      <h2 style="font-size:var(--font-4xl)">Hospitals our alumni serve</h2>
+    </div>
+    <div class="recruiter-grid">
+      <div class="recruiter-chip reveal">AIIMS</div>
+      <div class="recruiter-chip reveal">Apollo Hospitals</div>
+      <div class="recruiter-chip reveal">Fortis Healthcare</div>
+      <div class="recruiter-chip reveal">CMC Vellore</div>
+      <div class="recruiter-chip reveal">Manipal Hospitals</div>
+      <div class="recruiter-chip reveal">Narayana Health</div>
+      <div class="recruiter-chip reveal">Max Healthcare</div>
+      <div class="recruiter-chip reveal">Tata Memorial</div>
+      <div class="recruiter-chip reveal">Kokilaben Hospital</div>
+      <div class="recruiter-chip reveal">Global Hospitals</div>
+      <div class="recruiter-chip reveal">Government Medical Services</div>
+      <div class="recruiter-chip reveal">NHS (UK)</div>
+    </div>
+  </div>
+</section>
+
+<div class="pulse-divider">
+  <svg viewBox="0 0 1200 46" preserveAspectRatio="none">
+    <path class="pulse-line-path" d="M0,23 L260,23 L300,23 L320,4 L345,42 L365,14 L380,23 L440,23 L470,23 L495,6 L515,38 L535,16 L555,23 L900,23 L930,23 L955,4 L975,42 L995,14 L1015,23 L1200,23" />
+  </svg>
+</div>
+
+<!-- ============ FACTS ============ -->
+<section class="facts" id="research">
+  <div class="container facts-inner">
+    <div class="facts-copy reveal">
+      <span class="eyebrow">By the Numbers</span>
+      <h2>Four decades of clinical &amp; academic excellence</h2>
+      <p>Founded to build clinicians who train where they will one day practise — inside a full-scale teaching hospital.</p>
+    </div>
+    <div class="facts-grid">
+      <div class="fact-cell reveal"><strong>1985</strong><span>Parent University Est.</span></div>
+      <div class="fact-cell reveal"><strong>52,000+</strong><span>Students Across Campuses</span></div>
+      <div class="fact-cell reveal"><strong>#1</strong><span>Private Medical College, TN</span></div>
+      <div class="fact-cell reveal"><strong>17</strong><span>Constituent Institutions</span></div>
+      <div class="fact-cell reveal"><strong>A++</strong><span>NAAC Accreditation</span></div>
+      <div class="fact-cell reveal"><strong>800+</strong><span>Research Publications / Yr</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Campus Life</span>
+      <h2 style="font-size:var(--font-5xl)">A campus built around care</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-tile g-big reveal" style="background-image:url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=1000&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-primary), var(--color-navy));"><span>Central Teaching Hospital</span></div>
+      <div class="gallery-tile reveal" style="background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-secondary), var(--color-teal));"><span>Clinical Rounds</span></div>
+      <div class="gallery-tile reveal" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-purple), var(--color-navy-medium));"><span>Study Halls</span></div>
+      <div class="gallery-tile reveal" style="background-image:url('https://images.unsplash.com/photo-1516549655169-df83a0774514?w=700&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-accent-red-light), var(--color-purple));"><span>Hospital Corridors</span></div>
+      <div class="gallery-tile reveal" style="background-image:url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=700&q=70&auto=format&fit=crop'), linear-gradient(135deg, var(--color-orange), var(--color-accent-yellow-top));"><span>Student Residences</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="contact">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <div class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8.1 2.4 4.5 6 4.1c2-.2 3.7.9 4.8 2.4h2.4C14.3 5 16 3.9 18 4.1c3.6.4 5.5 4 4 7.6C19.5 16.4 12 21 12 21z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div class="brand-text"><h1>SRM Medical College</h1><span>Hospital &amp; Research Centre</span></div>
+        </div>
+        <p>An NMC-approved, NAAC A++ accredited medical college with a 1,200-bed attached teaching hospital in Tiruchirappalli, Tamil Nadu.</p>
+      </div>
+      <div><h5>Programmes</h5>
+        <ul><li><a href="#courses">MBBS</a></li><li><a href="#courses">BDS</a></li><li><a href="#courses">B.Sc Nursing</a></li><li><a href="#courses">Allied Health Sciences</a></li><li><a href="#courses">MD / MS / DNB</a></li></ul>
+      </div>
+      <div><h5>Institution</h5>
+        <ul><li><a href="#hospital">Teaching Hospital</a></li><li><a href="#research">Research</a></li><li><a href="#admissions">Admissions</a></li><li><a href="#">Fee Structure</a></li><li><a href="#">Careers</a></li></ul>
+      </div>
+      <div><h5>Reach Us</h5>
+        <ul>
+          <li>SRM Nagar, Trichy–Chennai Highway, Tiruchirappalli, Tamil Nadu, India</li>
+          <li>admissions@srmmedical.edu.in</li>
+          <li>Toll Free: 1800-XXX-XXXX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 SRM Medical College Hospital &amp; Research Centre. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+// Mobile nav toggle
+document.getElementById('navToggle').addEventListener('click', function(){
+  document.querySelector('.nav-links').classList.toggle('mobile-open');
+});
+
+// Course accordion
+document.querySelectorAll('.course-trigger').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.closest('.course-item');
+    var wasActive = item.classList.contains('active');
+    document.querySelectorAll('.course-item').forEach(function(i){
+      i.classList.remove('active');
+      i.querySelector('.course-panel').style.maxHeight = null;
+    });
+    if(!wasActive){
+      item.classList.add('active');
+      var panel = item.querySelector('.course-panel');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+});
+// init open panel height
+window.addEventListener('load', function(){
+  document.querySelectorAll('.course-item.active .course-panel').forEach(function(p){
+    p.style.maxHeight = p.scrollHeight + 'px';
+  });
+});
+
+// Reveal on scroll
+var revealEls = document.querySelectorAll('.reveal');
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(function(el){ io.observe(el); });
+
+// Counter animation
+var counters = document.querySelectorAll('.counter');
+var counterIO = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      var el = entry.target;
+      var target = parseInt(el.getAttribute('data-target'), 10);
+      var current = 0;
+      var step = Math.max(1, Math.ceil(target / 60));
+      var timer = setInterval(function(){
+        current += step;
+        if(current >= target){ current = target; clearInterval(timer); }
+        el.textContent = current + (target >= 90 ? (target===96 ? '%':'+') : '+');
+      }, 25);
+      counterIO.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(function(c){ counterIO.observe(c); });
+</script>
+</body>
+</html>
